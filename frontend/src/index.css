@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-mist text-ink font-sans; }
+:focus-visible { outline: 2px solid #1b2540; outline-offset: 2px; }
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center rounded-md bg-ink px-4 py-2 text-sm font-medium text-white hover:bg-[#2a3860] disabled:opacity-50; }
+  .btn-light { @apply inline-flex items-center justify-center rounded-md border border-line bg-white px-3 py-1.5 text-sm font-medium hover:bg-mist; }
+  .btn-danger { @apply inline-flex items-center justify-center rounded-md border border-red-300 bg-white px-3 py-1.5 text-sm font-medium text-red-700 hover:bg-red-50; }
+  .input { @apply w-full rounded-md border border-line bg-white px-3 py-2 text-sm; }
+  .label { @apply mb-1 block text-xs font-medium text-slate-600; }
+  .panel { @apply rounded-lg border border-line bg-white p-4; }
+}
